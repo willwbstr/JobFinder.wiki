@@ -1,0 +1,3 @@
+Welcome to the JobFinder wiki!
+
+The “Job Finder” will track job search activities, list out job openings with location, phone number, e-mail, website and contact information as well as any notes needed for pertaining information. It will show the latest job openings via job websites and allow you to interact with said websites through the interface. It will be able to search and filter through active jobs that have been applied for and be able to print or display any information about these jobs at a click of the button.  It will also have an “Event” scheduler that will link to a calendar to display and remind of important dates and times as well as what the event is. All this through an easy to use user interface.   
